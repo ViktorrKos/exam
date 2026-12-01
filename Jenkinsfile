@@ -1,8 +1,8 @@
 pipeline {
     agent any
-        environment {
+    environment {
         IMAGE_NAME = 'vkdevinfo/exam-days'
-        PATH = "C:\\Program Files\\Docker\\Docker\\resources\\bin;${env.PATH}"
+        PATH = "C:\\Users\\Viktor\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
     }
     stages {
         stage('Build') {
